@@ -97,7 +97,8 @@
                 </label>
                 <div class="mb-2">
                     <img id="mainImagePreview"
-                         src="{{ $destination->main_image_url }}"
+                         src="{{ $destination->main_image ? asset('destinations/' . basename($destination->main_image)) : asset('images/default-wisata.jpg') }}"
+                         onerror="if(!this.dataset.triedStorage){this.dataset.triedStorage=1;this.src='{{ $destination->main_image ? asset('storage/destinations/' . basename($destination->main_image)) : asset('images/default-wisata.jpg') }}';}else{this.onerror=null;this.src='{{ asset('images/default-wisata.jpg') }}';}"
                          alt="{{ $destination->name }}"
                          class="rounded-3 border object-fit-cover"
                          style="height: 130px; min-width: 180px; max-width: 100%;">
