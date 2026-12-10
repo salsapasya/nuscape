@@ -45,8 +45,15 @@
             <div class="col-lg-3">
                 <div class="card bg-white">
                     <div class="card-body p-3">
+                        @php
+                            $rawAvatar = trim((string) (auth()->user()->avatar ?? ''));
+                            $cleanAvatar = preg_replace('#^(public/|storage/)#i', '', ltrim(str_replace('\\', '/', $rawAvatar), '/'));
+                            $sidebarAvatarUrl = str_starts_with($rawAvatar, 'http')
+                                ? $rawAvatar
+                                : ($cleanAvatar !== '' ? asset($cleanAvatar) : auth()->user()->avatar_url);
+                        @endphp
                         <div class="d-flex align-items-center gap-3 mb-3 pb-3" style="border-bottom: 1px solid rgba(224, 82, 121, 0.15);">
-                            <img src="{{ auth()->user()->avatar_url }}"
+                            <img src="{{ $sidebarAvatarUrl }}"
                                  alt="{{ auth()->user()->name }}" class="rounded-circle object-fit-cover flex-shrink-0"
                                  style="border: 2px solid #f9a8d4;" width="50" height="50">
                             <div class="overflow-hidden">
