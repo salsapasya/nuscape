@@ -54,6 +54,7 @@
                         @endphp
                         <div class="d-flex align-items-center gap-3 mb-3 pb-3" style="border-bottom: 1px solid rgba(224, 82, 121, 0.15);">
                             <img src="{{ $sidebarAvatarUrl }}"
+                                 onerror="if(!this.dataset.triedStorage){this.dataset.triedStorage=1;this.src='{{ auth()->user()->avatar_url }}';}else{this.onerror=null;}"
                                  alt="{{ auth()->user()->name }}" class="rounded-circle object-fit-cover flex-shrink-0"
                                  style="border: 2px solid #f9a8d4;" width="50" height="50">
                             <div class="overflow-hidden">
