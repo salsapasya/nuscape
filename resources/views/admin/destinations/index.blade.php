@@ -72,8 +72,8 @@
                     <tr>
                         <td>
                             <div class="d-flex align-items-center gap-3 overflow-hidden">
-                                <img src="{{ $destination->main_image_url }}"
-                                     onerror="this.onerror=null;this.src='{{ asset('images/default-wisata.jpg') }}';"
+                                <img src="{{ $destination->main_image ? asset('destinations/' . basename($destination->main_image)) : asset('images/default-wisata.jpg') }}"
+                                     onerror="if(!this.dataset.triedStorage){this.dataset.triedStorage=1;this.src='{{ $destination->main_image ? asset('storage/destinations/' . basename($destination->main_image)) : asset('images/default-wisata.jpg') }}';}else{this.onerror=null;this.src='{{ asset('images/default-wisata.jpg') }}';}"
                                      alt="{{ $destination->name }}"
                                      class="rounded-3 border object-fit-cover flex-shrink-0"
                                      style="width: 56px; height: 42px;">
