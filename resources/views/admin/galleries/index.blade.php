@@ -14,10 +14,25 @@
 
         <div class="row g-3">
             @forelse($destinations as $dest)
+                @php
+                    $rawCover = trim((string) ($dest->main_image ?? ''));
+                    $cleanCover = preg_replace('#^(public/|storage/)#i', '', ltrim(str_replace('\\', '/', $rawCover), '/'));
+                    if ($rawCover === '' || str_ends_with(strtolower($rawCover), '.svg') || basename($rawCover) === 'default-wisata.jpg') {
+                        $coverUrl = asset('images/default-wisata.jpg');
+                    } elseif (str_starts_with($rawCover, 'http://') || str_starts_with($rawCover, 'https://')) {
+                        $coverUrl = $rawCover;
+                    } elseif (is_file(public_path($cleanCover))) {
+                        $coverUrl = asset($cleanCover);
+                    } elseif (is_file(public_path('images/' . basename($cleanCover)))) {
+                        $coverUrl = asset('images/' . basename($cleanCover));
+                    } else {
+                        $coverUrl = asset('storage/' . $cleanCover);
+                    }
+                @endphp
                 <div class="col-md-6 col-lg-4">
                     <div class="border rounded-4 overflow-hidden h-100 d-flex flex-column bg-white">
                         <div class="position-relative" style="height: 175px;">
-                            <img src="{{ $dest->main_image ? asset('storage/' . $dest->main_image) : asset('images/default-wisata.jpg') }}"
+                            <img src="{{ $coverUrl }}"
                                  onerror="this.onerror=null;this.src='{{ asset('images/default-wisata.jpg') }}';"
                                  alt="{{ $dest->name }}"
                                  class="w-100 h-100 object-fit-cover">
@@ -152,9 +167,19 @@
         <div class="row g-3">
             @forelse($galleries as $item)
                 @php
-                    $thumbUrl = ($item->image && !str_ends_with($item->image, '.svg') && $item->image !== 'default-wisata.jpg')
-                        ? asset('storage/' . $item->image)
-                        : asset('images/default-wisata.jpg');
+                    $rawImg = trim((string) ($item->image ?? ''));
+                    $cleanImg = preg_replace('#^(public/|storage/)#i', '', ltrim(str_replace('\\', '/', $rawImg), '/'));
+                    if ($rawImg === '' || str_ends_with(strtolower($rawImg), '.svg') || basename($rawImg) === 'default-wisata.jpg') {
+                        $thumbUrl = asset('images/default-wisata.jpg');
+                    } elseif (str_starts_with($rawImg, 'http://') || str_starts_with($rawImg, 'https://')) {
+                        $thumbUrl = $rawImg;
+                    } elseif (is_file(public_path($cleanImg))) {
+                        $thumbUrl = asset($cleanImg);
+                    } elseif (is_file(public_path('images/' . basename($cleanImg)))) {
+                        $thumbUrl = asset('images/' . basename($cleanImg));
+                    } else {
+                        $thumbUrl = asset('storage/' . $cleanImg);
+                    }
                 @endphp
                 <div class="col-md-6 col-lg-3">
                     <div class="border rounded-4 overflow-hidden h-100 d-flex flex-column gallery-manage-card transition">

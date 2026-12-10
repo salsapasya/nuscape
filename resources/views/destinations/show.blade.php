@@ -79,9 +79,19 @@
                     <div class="row g-3">
                         @foreach($destination->galleries as $gallery)
                             @php
-                                $gallerySrc = ($gallery->image && !str_ends_with($gallery->image, '.svg') && $gallery->image !== 'default-wisata.jpg')
-                                    ? route('destinations.photo', ['file' => basename($gallery->image)])
-                                    : asset('images/default-wisata.jpg');
+                                $rawGalleryImg = trim((string) ($gallery->image ?? ''));
+                                $cleanGalleryImg = preg_replace('#^(public/|storage/)#i', '', ltrim(str_replace('\\', '/', $rawGalleryImg), '/'));
+                                if ($rawGalleryImg === '' || str_ends_with(strtolower($rawGalleryImg), '.svg') || basename($rawGalleryImg) === 'default-wisata.jpg') {
+                                    $gallerySrc = asset('images/default-wisata.jpg');
+                                } elseif (str_starts_with($rawGalleryImg, 'http://') || str_starts_with($rawGalleryImg, 'https://')) {
+                                    $gallerySrc = $rawGalleryImg;
+                                } elseif (is_file(public_path($cleanGalleryImg))) {
+                                    $gallerySrc = asset($cleanGalleryImg);
+                                } elseif (is_file(public_path('images/' . basename($cleanGalleryImg)))) {
+                                    $gallerySrc = asset('images/' . basename($cleanGalleryImg));
+                                } else {
+                                    $gallerySrc = asset('storage/' . $cleanGalleryImg);
+                                }
                                 $hasCaption = filled($gallery->caption);
                             @endphp
                             <div class="col-6 col-md-4">
@@ -298,4 +308,4 @@
         }
     });
 </script>
-@endpush
+@endpush    
