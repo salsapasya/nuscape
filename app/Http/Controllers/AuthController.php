@@ -13,6 +13,7 @@ use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Password;
 use Illuminate\Support\Str;
 use Laravel\Socialite\Facades\Socialite;
+use Throwable;
 
 class AuthController extends Controller
 {
@@ -155,13 +156,33 @@ class AuthController extends Controller
 
     public function sendResetLink(Request $request)
     {
+        $request->merge([
+            'email' => strtolower(trim((string) $request->email)),
+        ]);
+
         $request->validate(['email' => ['required', 'email']]);
 
-        $status = Password::sendResetLink($request->only('email'));
+        try {
+            $status = Password::sendResetLink($request->only('email'));
+        } catch (Throwable $e) {
+            return back()->withErrors([
+                'email' => 'Gagal mengirim email reset: ' . $e->getMessage(),
+            ])->withInput($request->only('email'));
+        }
 
-        return $status === Password::RESET_LINK_SENT
-            ? back()->with('status', 'Tautan atur ulang kata sandi telah dikirim ke emailmu.')
-            : back()->withErrors(['email' => 'Email tidak ditemukan di sistem.']);
+        if ($status === Password::RESET_LINK_SENT) {
+            return back()->with('status', 'Tautan atur ulang kata sandi telah dikirim ke emailmu.');
+        }
+
+        if ($status === Password::RESET_THROTTLED) {
+            return back()->withErrors([
+                'email' => 'Tautan baru saja dikirim. Silakan tunggu 1 menit sebelum meminta lagi.',
+            ])->withInput($request->only('email'));
+        }
+
+        return back()->withErrors([
+            'email' => 'Email tidak ditemukan di sistem.',
+        ])->withInput($request->only('email'));
     }
 
     public function showResetPassword(Request $request, string $token)
