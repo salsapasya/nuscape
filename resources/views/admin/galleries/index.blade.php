@@ -264,7 +264,6 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            // 1. Pratinjau unggah multi-foto bertahap + keterangan masing-masing foto
             const input = document.getElementById('gallery-images-input');
             const wrapper = document.getElementById('gallery-preview-wrapper');
             const grid = document.getElementById('gallery-preview-grid');
@@ -402,7 +401,6 @@
                 });
             }
 
-            // 2. Seleksi banyak foto untuk hapus sekaligus (Multiple Delete)
             const selectAllCheckbox = document.getElementById('select-all-galleries');
             const itemCheckboxes = Array.from(document.querySelectorAll('.gallery-select-checkbox'));
             const bulkDeleteBtn = document.getElementById('bulk-delete-btn');
@@ -448,7 +446,6 @@
                 cb.addEventListener('change', updateSelectionState);
             });
 
-            // 3. Modal Edit Keterangan Foto
             const editCaptionModal = document.getElementById('editCaptionModal');
             if (editCaptionModal) {
                 editCaptionModal.addEventListener('show.bs.modal', function (event) {

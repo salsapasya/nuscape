@@ -19,7 +19,6 @@ $resolvePublicStorageFile = function (string $relativePath): ?string {
             return $realExact;
         }
 
-        // Fallback case-insensitive per segmen folder & nama file untuk Linux container
         $currentDir = $baseDir;
         $segments = explode('/', $cleanPath);
         $found = true;
@@ -56,7 +55,6 @@ $resolvePublicStorageFile = function (string $relativePath): ?string {
         }
     }
 
-    // Fallback ke folder public/ dan public/images/ (untuk foto dari seeder)
     $publicExact = public_path(str_replace('/', DIRECTORY_SEPARATOR, $cleanPath));
     if (is_file($publicExact)) {
         return $publicExact;

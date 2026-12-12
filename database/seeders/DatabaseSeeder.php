@@ -8,8 +8,11 @@ use App\Models\Facility;
 use App\Models\Gallery;
 use App\Models\Report;
 use App\Models\User;
+use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
@@ -17,6 +20,43 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        // Otomatis buat tabel password_reset_tokens jika belum ada (tanpa ubah migration, aman untuk Railway)
+        if (!Schema::hasTable('password_reset_tokens')) {
+            Schema::create('password_reset_tokens', function (Blueprint $table) {
+                $table->string('email')->primary();
+                $table->string('token');
+                $table->timestamp('created_at')->nullable();
+            });
+        }
+
+        Storage::disk('public')->makeDirectory('destinations');
+        Storage::disk('public')->makeDirectory('galleries');
+
+        // 1. Prioritaskan data lengkap hasil export (data lama + data tambahan dari localhost)
+        $jsonPath = database_path('seeders/backup_data.json');
+        if (file_exists($jsonPath)) {
+            $data = json_decode(file_get_contents($jsonPath), true);
+
+            $tables = [
+                'users',
+                'categories',
+                'facilities',
+                'destinations',
+                'destination_facility',
+                'galleries',
+                'reports',
+            ];
+
+            foreach ($tables as $table) {
+                if (!empty($data[$table])) {
+                    DB::table($table)->insertOrIgnore($data[$table]);
+                }
+            }
+
+            return;
+        }
+
+        // 2. Cadangan (fallback) seeder bawaan jika backup_data.json tidak ditemukan
         User::updateOrCreate(
             ['email' => 'nuscapeid@gmail.com'],
             [
@@ -65,9 +105,6 @@ class DatabaseSeeder extends Seeder
         foreach ($facilityNames as $fName) {
             $facilityModels[$fName] = Facility::create(['name' => $fName]);
         }
-
-        Storage::disk('public')->makeDirectory('destinations');
-        Storage::disk('public')->makeDirectory('galleries');
 
         $destinationsData = [
             [

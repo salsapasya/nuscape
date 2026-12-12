@@ -71,7 +71,6 @@
 </head>
 <body class="bg-nuscape-canvas">
     <div class="d-flex min-vh-100 admin-shell">
-        <!-- Sidebar Admin Forest Green & Rose Pink -->
         <aside class="admin-sidebar offcanvas-lg offcanvas-start text-white p-3 d-flex flex-column flex-shrink-0"
                tabindex="-1" id="adminSidebar" aria-labelledby="adminSidebarLabel">
             <div class="d-flex align-items-center justify-content-between mb-4 px-2 pt-1">
@@ -135,7 +134,6 @@
             </div>
         </aside>
 
-        <!-- Konten Utama Admin -->
         <div class="d-flex flex-column admin-main">
             <header class="admin-topbar px-3 px-md-4 py-3 d-flex justify-content-between align-items-center gap-2">
                 <div class="d-flex align-items-center gap-2 min-w-0">

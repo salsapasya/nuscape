@@ -171,7 +171,6 @@
 
         function syncMapFromInputs() {
             const rawLat = String(latInput.value).trim();
-            // Jika menempel pasangan koordinat Google Maps sekaligus: "-8.0784353, 113.6917260"
             if (rawLat.includes(',')) {
                 const parts = rawLat.split(',').map(s => s.trim());
                 if (parts.length === 2 && !isNaN(parseFloat(parts[0])) && !isNaN(parseFloat(parts[1]))) {

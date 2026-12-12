@@ -158,19 +158,16 @@
             lngInput.value = Number(lng).toFixed(7);
         }
 
-        // Klik pada peta -> pindahkan pin & perbarui input
         map.on('click', function (e) {
             marker.setLatLng(e.latlng);
             updateInputs(e.latlng.lat, e.latlng.lng);
         });
 
-        // Geser pin langsung -> perbarui input
         marker.on('dragend', function () {
             const pos = marker.getLatLng();
             updateInputs(pos.lat, pos.lng);
         });
 
-        // Ketik / tempel koordinat dari Google Maps -> geser pin & peta otomatis
         function syncMapFromInputs() {
             const rawLat = String(latInput.value).trim();
             if (rawLat.includes(',')) {
@@ -203,7 +200,6 @@
 
         setTimeout(() => map.invalidateSize(), 200);
 
-        // Live preview foto utama saat Choose File
         const mainImageInput = document.getElementById('mainImageInput');
         const mainImagePreviewWrapper = document.getElementById('mainImagePreviewWrapper');
         const mainImagePreview = document.getElementById('mainImagePreview');

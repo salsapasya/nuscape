@@ -1,0 +1,699 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Administrator NUSCAPE",
+            "email": "nuscapeid@gmail.com",
+            "google_id": null,
+            "avatar": null,
+            "role": "admin",
+            "password": "$2y$12$nF4mClVqwZVMcB5Fv4U3zO6nLRDfYn2FC0d4M6dk9QXggpviTLAg.",
+            "remember_token": "aewgcUXjVGIhB0lHnop9sUAOchLRT6PqXth1sIiKX81u3X078VG25tHDTQj0",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-07 05:43:21"
+        },
+        {
+            "id": 2,
+            "name": "Raka Pratama",
+            "email": "wisatawan@nuscape.id",
+            "google_id": null,
+            "avatar": null,
+            "role": "user",
+            "password": "$2y$12$W5wumIxvVsGYaBn0KSPb0uinOQYM6ff1Zcz//75.GOzuVsRvU6/BG",
+            "remember_token": null,
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 3,
+            "name": "pasyaa",
+            "email": "salsapasya19@gmail.com",
+            "google_id": "105270128711566115601",
+            "avatar": "https://lh3.googleusercontent.com/a/ACg8ocLcCpSBR-oDu05GM6br7FiQuCzVlY-iwdVZTfWIJpvsTqqbLA=s96-c",
+            "role": "user",
+            "password": null,
+            "remember_token": "6vjr1XPaC0mBODxg5H9mN3DbfP6WVKMm6j3PZpr2Z0rWIDe39Cvmaif07GwE",
+            "created_at": "2026-12-04 07:42:25",
+            "updated_at": "2026-12-04 07:50:15"
+        },
+        {
+            "id": 4,
+            "name": "manda",
+            "email": "mandragorawr06@gmail.com",
+            "google_id": null,
+            "avatar": "avatars/raDygOrpj5CyhTRbNNBb73NO5NUp8d4uzgEqlnuK.png",
+            "role": "user",
+            "password": "$2y$12$MlUdQngF3tZnoBEYijBo0uLFx0VrNlci99yyebgF.cYlxGayUOxsy",
+            "remember_token": "bc4KT5U8gqOxyiEcviZknLMxkEbXFiSzheQmZEPngixBNWAQkHoFgkML7Mn2",
+            "created_at": "2026-12-07 04:30:41",
+            "updated_at": "2026-12-07 05:35:49"
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "Wisata Bahari & Pantai",
+            "description": "Pesona pesisir selatan Kabupaten Jember dengan panorama tebing karang, teluk, dan ombak Samudra Hindia.",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 2,
+            "name": "Wisata Alam & Pegunungan",
+            "description": "Kawasan dataran tinggi, perkebunan lereng Argopuro, air terjun alami, dan udara sejuk Kabupaten Jember.",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 3,
+            "name": "Agrowisata & Edukasi",
+            "description": "Destinasi wisata berbasis perkebunan kopi, kakao, botani, dan pembelajaran alam khas Jember.",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 4,
+            "name": "Wisata Budaya & Sejarah",
+            "description": "Ruang edukasi literasi, sejarah aksara nusantara, dan kekayaan budaya masyarakat Pandhalungan Jember.",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 7,
+            "name": "Wisata Buatan & Rekreasi Keluarga",
+            "description": "Wahana rekreasi modern, taman bermain air, dan destinasi hiburan keluarga yang ramah anak di Kabupaten Jember.",
+            "created_at": "2026-12-09 13:53:26",
+            "updated_at": "2026-12-09 13:53:26"
+        }
+    ],
+    "facilities": [
+        {
+            "id": 1,
+            "name": "Area Parkir Luas",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 2,
+            "name": "Toilet Umum",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 3,
+            "name": "Mushola",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 4,
+            "name": "Warung Kuliner & Kafe",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 5,
+            "name": "Gazebo & Area Istirahat",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 6,
+            "name": "Spot Foto Panorama",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 7,
+            "name": "Pusat Informasi Wisata",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 8,
+            "name": "Akses Ramah Keluarga",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        }
+    ],
+    "destinations": [
+        {
+            "id": 1,
+            "category_id": 1,
+            "name": "Pantai Tanjung Papuma",
+            "slug": "pantai-tanjung-papuma",
+            "description": "Pantai Tanjung Papuma (Pasir Putih Malikan) merupakan ikon wisata bahari unggulan Kabupaten Jember. Dikelilingi hutan lindung dan gugusan batu karang eksotis seperti Siti Hinggil, pantai ini menawarkan panorama matahari terbit dan terbenam dengan hamparan pasir putih bersih.",
+            "address": "Desa Lojejer, Kecamatan Wuluhan, Kabupaten Jember, Jawa Timur 68162",
+            "ticket_price": 25000,
+            "opening_hours": "06.00 - 18.00 WIB",
+            "latitude": "-8.4316820",
+            "longitude": "113.5539240",
+            "main_image": "destinations/DZ7iil774JFfmaqBthEpQ2rLEyMivBMw1nMhVnVj.jpg",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-08 07:31:38"
+        },
+        {
+            "id": 2,
+            "category_id": 1,
+            "name": "Pantai Payangan & Bukit Samboja",
+            "slug": "pantai-payangan-bukit-samboja",
+            "description": "Pantai Payangan terkenal dengan deretan perahu nelayan tradisional yang bersandar di teluk alami serta Bukit Samboja yang menawarkan pemandangan garis pantai selatan Jember dari ketinggian 360 derajat.",
+            "address": "Dusun Payangan, Desa Sumberejo, Kecamatan Ambulu, Kabupaten Jember, Jawa Timur 68172",
+            "ticket_price": 10000,
+            "opening_hours": "24 Jam",
+            "latitude": "-8.4362429",
+            "longitude": "113.5812575",
+            "main_image": "destinations/UNk14ryyRCCqPZeQXh0cgFPjjgT5Fc9Ieb6YKD4y.jpg",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-11 06:56:20"
+        },
+        {
+            "id": 3,
+            "category_id": 2,
+            "name": "Puncak Rembangan",
+            "slug": "puncak-rembangan",
+            "description": "Terletak di lereng Pegunungan Argopuro pada ketinggian sekitar 650 mdpl, Puncak Rembangan menyajikan udara sejuk, hamparan perkebunan kopi dan buah naga, serta panorama gemerlap lampu Kota Jember pada malam hari.",
+            "address": "Desa Kemuning Lor, Kecamatan Arjasa, Kabupaten Jember, Jawa Timur 68191",
+            "ticket_price": 15000,
+            "opening_hours": "07.00 - 21.00 WIB",
+            "latitude": "-8.0773943",
+            "longitude": "113.6919492",
+            "main_image": "destinations/gvnwzknNvFSue1f0odts8a6QFuaoUN6aPWVvYeh1.webp",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-09 13:42:10"
+        },
+        {
+            "id": 4,
+            "category_id": 2,
+            "name": "Air Terjun Tancak",
+            "slug": "air-terjun-tancak",
+            "description": "Air Terjun Tancak adalah air terjun tertinggi di Kabupaten Jember dengan ketinggian sekitar 82 meter. Perjalanan menuju lokasi melewati perkebunan kopi rakyat dan jalur trekking hutan hujan tropis lereng Gunung Argopuro.",
+            "address": "Area Pegunungan Argopuro, Desa Suci, Kecamatan Panti, Kabupaten Jember, Jawa Timur 68153",
+            "ticket_price": 10000,
+            "opening_hours": "07.00 - 16.00 WIB",
+            "latitude": "-8.0468120",
+            "longitude": "113.6354180",
+            "main_image": "destinations/rNTcU8SX3VnlsIszhMzZNjrdMcNCxvfZzfRCCp0V.jpg",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-07 06:42:25"
+        },
+        {
+            "id": 6,
+            "category_id": 3,
+            "name": "Agrowisata Puslitkoka Jember",
+            "slug": "agrowisata-puslitkoka-jember",
+            "description": "Pusat Penelitian Kopi dan Kakao Indonesia (Puslitkoka) menghadirkan wisata edukasi proses pengolahan kopi dan cokelat dari kebun hingga penyajian, dilengkapi tur kereta kayu keliling kebun riset.",
+            "address": "Jl. PB Sudirman No. 90, Desa Nogosari, Kecamatan Rambipuji, Kabupaten Jember, Jawa Timur 68152",
+            "ticket_price": 15000,
+            "opening_hours": "08.00 - 16.00 WIB",
+            "latitude": "-8.2580560",
+            "longitude": "113.6083330",
+            "main_image": "destinations/x4c6FtPVArkvVXzDHY0P4OEuMMP3D5Wudmu22DHt.jpg",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-07 06:44:11"
+        },
+        {
+            "id": 7,
+            "category_id": 4,
+            "name": "Museum Huruf Jember",
+            "slug": "museum-huruf-jember",
+            "description": "Satu-satunya museum di Indonesia yang secara khusus mendokumentasikan sejarah perkembangan aksara dunia dan aksara nusantara mulai dari piktogram, aksara Jawa, Lontara, hingga tipografi modern.",
+            "address": "Jl. Bengawan Solo No. 27, Tegal Boto Lor, Kecamatan Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+            "ticket_price": 0,
+            "opening_hours": "09.00 - 17.00 WIB",
+            "latitude": "-8.1726390",
+            "longitude": "113.7048610",
+            "main_image": "destinations/BKNICCseQR2ImKPgpD56lCek1In7SpvfCx4XphuB.jpg",
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-07 06:45:31"
+        },
+        {
+            "id": 8,
+            "category_id": 1,
+            "name": "Teluk Love",
+            "slug": "teluk-love",
+            "description": "Pemandangan teluk berbentuk hati yang luas dan terkenal, ditandai dengan akses masuk yang ramai dan artistik.",
+            "address": "Jl. Ambulu - Watu Ulo, Sido Mulyo, Sumberrejo, Kec. Ambulu, Kabupaten Jember, Jawa Timur 68162",
+            "ticket_price": 10000,
+            "opening_hours": "05.00 - 19.00 WIB",
+            "latitude": "-8.4409483",
+            "longitude": "113.5838769",
+            "main_image": "destinations/OSsfrA6SEnpppfS7ncL894sr8bMuuDUdXfS1SMGI.jpg",
+            "created_at": "2026-12-07 18:52:01",
+            "updated_at": "2026-12-07 18:52:01"
+        },
+        {
+            "id": 9,
+            "category_id": 7,
+            "name": "Jember Mini Zoo",
+            "slug": "jember-mini-zoo",
+            "description": "Jember Mini Zoo beroperasi sejak Mei 2021, Jember Mini Zoo merupakan kebun binatang mini di Kabupaten Jember. Terletak di Jl. Brawijaya, Komplek RedjoAgung, Tanjung, Mangli, Kaliwates, Jember Regency, East Java 68131, jarak tempuh menuju Jember Mini Zoo sekitar 200 meter dari jalan utama Jember - Surabaya, jika menggunakan kendaraan pribadi membutuhkan waktu kurang lebih 5 menit. Dibuka untuk segala kalangan masyarakat , setiap hari dengan jadwal Senin - Kamis jam 09.00 - 16.00 WIB dan Jumat jam 09.00 - 17.00 WIB, dan Sabtu - Minggu jam 08.00 - 17.00 WIB. Mengusung konsep eduwisata, Jember Mini Zoo menghadirkan beragam jenis wahana rekreasi seperti mini waterboom, taman pelangi, playground, feeding hewan, panahan serta danau buatan.",
+            "address": "Jl. Brawijaya, Komplek RedjoAgung, Tanjung, Mangli, Kecamatan Kaliwates, Kabupaten Jember, Jawa Timur",
+            "ticket_price": 35000,
+            "opening_hours": "09.00 - 17.00 WIB",
+            "latitude": "-8.1901572",
+            "longitude": "113.6484106",
+            "main_image": "destinations/XZgXPbSZge7Sc8RJyL5rvBkpTmturXLc6iD2Ed9N.webp",
+            "created_at": "2026-12-09 14:06:51",
+            "updated_at": "2026-12-09 14:22:56"
+        }
+    ],
+    "destination_facility": [
+        {
+            "destination_id": 1,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 2,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 4,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 7,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 1
+        },
+        {
+            "destination_id": 1,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 2,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 4,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 7,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 2
+        },
+        {
+            "destination_id": 1,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 2,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 4,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 3
+        },
+        {
+            "destination_id": 1,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 2,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 4
+        },
+        {
+            "destination_id": 1,
+            "facility_id": 5
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 5
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 5
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 5
+        },
+        {
+            "destination_id": 1,
+            "facility_id": 6
+        },
+        {
+            "destination_id": 2,
+            "facility_id": 6
+        },
+        {
+            "destination_id": 4,
+            "facility_id": 6
+        },
+        {
+            "destination_id": 8,
+            "facility_id": 6
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 6
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 7
+        },
+        {
+            "destination_id": 7,
+            "facility_id": 7
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 7
+        },
+        {
+            "destination_id": 3,
+            "facility_id": 8
+        },
+        {
+            "destination_id": 6,
+            "facility_id": 8
+        },
+        {
+            "destination_id": 7,
+            "facility_id": 8
+        },
+        {
+            "destination_id": 9,
+            "facility_id": 8
+        }
+    ],
+    "galleries": [
+        {
+            "id": 8,
+            "destination_id": 1,
+            "image": "galleries/HhxozH0coJ9rFrMq6ZrVkOEKWUWTYKpFXb1Bo2hY.webp",
+            "caption": "Panorama sore hari di Pantai Papuma",
+            "created_at": "2026-12-07 18:06:09",
+            "updated_at": "2026-12-07 18:06:09"
+        },
+        {
+            "id": 17,
+            "destination_id": 8,
+            "image": "galleries/3FZv9lqAtSHnoFDGE27uOksLPlB7gqpptGAnXVRR.jpg",
+            "caption": "Pemandangan teluk love dari atas",
+            "created_at": "2026-12-08 07:25:03",
+            "updated_at": "2026-12-08 07:25:03"
+        },
+        {
+            "id": 18,
+            "destination_id": 8,
+            "image": "galleries/3AsZFmhXI3DHh8uvAIeMMBzAwY8OF1DVqD5BKpxt.jpg",
+            "caption": "Teluk Love",
+            "created_at": "2026-12-08 07:25:03",
+            "updated_at": "2026-12-08 07:25:03"
+        },
+        {
+            "id": 19,
+            "destination_id": 8,
+            "image": "galleries/xmOsl3B83gLC52tdmggCIfV2kTpvDfANgH2vdA3x.jpg",
+            "caption": "Bukit Samboja yang berada di wilayah Teluk Love",
+            "created_at": "2026-12-08 07:25:03",
+            "updated_at": "2026-12-08 07:25:03"
+        },
+        {
+            "id": 20,
+            "destination_id": 1,
+            "image": "galleries/ty1RVPR7yIn86ocxXFa7Odpj4xSF5Ls4nwFoP1Ea.jpg",
+            "caption": "Keindahan panorama Pantai Tanjung Papuma",
+            "created_at": "2026-12-08 07:33:14",
+            "updated_at": "2026-12-08 07:33:14"
+        },
+        {
+            "id": 21,
+            "destination_id": 1,
+            "image": "galleries/MkJlsKVw8sIZSUdpdbH1Vixn0ZQizkSFSV35yDP0.jpg",
+            "caption": "Batu karang yang ikonik dari Pantai Tanjung Papuma",
+            "created_at": "2026-12-08 07:33:14",
+            "updated_at": "2026-12-08 07:33:14"
+        },
+        {
+            "id": 22,
+            "destination_id": 2,
+            "image": "galleries/E8o5hTzmoAS5bk8ImdLqCYV8tysmHUHnDXu4fvCr.jpg",
+            "caption": "Ayunan di atas Bukit Samboja",
+            "created_at": "2026-12-08 07:38:17",
+            "updated_at": "2026-12-08 07:38:17"
+        },
+        {
+            "id": 23,
+            "destination_id": 2,
+            "image": "galleries/t8iHQSTktzEMh1R1QDm74nEvu3NAMDgwGXTKYe4B.jpg",
+            "caption": "Pemandangan Pantai Payangan",
+            "created_at": "2026-12-08 07:38:17",
+            "updated_at": "2026-12-08 07:38:17"
+        },
+        {
+            "id": 24,
+            "destination_id": 2,
+            "image": "galleries/6hepLFa7GDohwCU4XzTI9mclRq0lK5EMMwuKeMxQ.jpg",
+            "caption": "Pantai Payangan dari atas Bukit Samboja",
+            "created_at": "2026-12-08 07:38:17",
+            "updated_at": "2026-12-08 07:38:17"
+        },
+        {
+            "id": 25,
+            "destination_id": 3,
+            "image": "galleries/vDuA41E2kGfNGHscN3iSQ5yq5x9fDXgXIoBmnLc2.jpg",
+            "caption": "City light dari atas Puncak Rembangan",
+            "created_at": "2026-12-08 07:41:34",
+            "updated_at": "2026-12-08 07:41:34"
+        },
+        {
+            "id": 26,
+            "destination_id": 3,
+            "image": "galleries/oZ6ot5WDZfvhcX4bAppB988m3TtBVVU6FcdgndUD.jpg",
+            "caption": "Suasana malam hari di Puncak Rembangan",
+            "created_at": "2026-12-08 07:41:34",
+            "updated_at": "2026-12-08 07:41:34"
+        },
+        {
+            "id": 27,
+            "destination_id": 3,
+            "image": "galleries/3S3w4gC1JIsJFhCAxnU9beulVv0KU0bRfJBk3rcj.webp",
+            "caption": "Suasana malam hari di Puncak Rembangan",
+            "created_at": "2026-12-08 07:41:34",
+            "updated_at": "2026-12-08 07:41:34"
+        },
+        {
+            "id": 28,
+            "destination_id": 3,
+            "image": "galleries/4CSeAuGGjoILknhj3K3vk25ACjYZW7rN1V4ucWuF.jpg",
+            "caption": "Suasana malam hari di Puncak Rembangan",
+            "created_at": "2026-12-08 07:41:34",
+            "updated_at": "2026-12-08 07:41:34"
+        },
+        {
+            "id": 29,
+            "destination_id": 3,
+            "image": "galleries/oV94yFDCNkrbtdTRrGAWyj842CPP1irwJQtssylA.webp",
+            "caption": "Suasana siang hari di Puncak Rembangan",
+            "created_at": "2026-12-08 07:41:34",
+            "updated_at": "2026-12-08 07:41:34"
+        },
+        {
+            "id": 30,
+            "destination_id": 6,
+            "image": "galleries/VFQFHrhPDV9rXQisHQPkxYn0N83QV2PRBxyHLaiY.jpg",
+            "caption": "Transportasi untuk keliling di dalam Puslitkoka Jember",
+            "created_at": "2026-12-08 07:44:44",
+            "updated_at": "2026-12-08 07:44:44"
+        },
+        {
+            "id": 31,
+            "destination_id": 6,
+            "image": "galleries/Q5eDRK02Ddpx96R67OPvrjTnzUet9FKEVzWpf04M.jpg",
+            "caption": "Salah satu produk olahan cokelat dari Puslitkoka Jember",
+            "created_at": "2026-12-08 07:44:44",
+            "updated_at": "2026-12-08 07:44:44"
+        },
+        {
+            "id": 32,
+            "destination_id": 6,
+            "image": "galleries/ivXGNfD0HH3uoLZwpFtgZgYC92KwyutdC3j8akeu.jpg",
+            "caption": "Salah satu produk olahan cokelat dari Puslitkoka Jember",
+            "created_at": "2026-12-08 07:44:44",
+            "updated_at": "2026-12-08 07:44:44"
+        },
+        {
+            "id": 33,
+            "destination_id": 6,
+            "image": "galleries/GdKtzxZufubf8yiQYcpst5uLs2gG3DkHH3PAL1dI.jpg",
+            "caption": "Puslitkoka Jember",
+            "created_at": "2026-12-08 07:44:44",
+            "updated_at": "2026-12-08 07:44:44"
+        },
+        {
+            "id": 34,
+            "destination_id": 4,
+            "image": "galleries/fk3LdG3pTZrvppuvNAlIzSQYUE9E3A1M5qztDS5d.jpg",
+            "caption": "Air Terjun Tancak",
+            "created_at": "2026-12-08 07:47:59",
+            "updated_at": "2026-12-08 07:47:59"
+        },
+        {
+            "id": 35,
+            "destination_id": 4,
+            "image": "galleries/0IzhK8I9bw7x8WrFlMnd0iNzgxg41zP43va16eiu.jpg",
+            "caption": "Air Terjun Tancak",
+            "created_at": "2026-12-08 07:47:59",
+            "updated_at": "2026-12-08 07:47:59"
+        },
+        {
+            "id": 36,
+            "destination_id": 4,
+            "image": "galleries/v5yPuQPwxdCsxrFndFJnCCThcoFqKd6nisoevdFd.jpg",
+            "caption": "Loket Air Terjun Tancak",
+            "created_at": "2026-12-08 07:47:59",
+            "updated_at": "2026-12-08 07:47:59"
+        },
+        {
+            "id": 37,
+            "destination_id": 7,
+            "image": "galleries/wTAwlG5qnaENYss0KPvFdD7wMABWD6w5LWbR0ICm.webp",
+            "caption": "Suasana di Museum Huruf Jember",
+            "created_at": "2026-12-08 07:50:52",
+            "updated_at": "2026-12-08 07:50:52"
+        },
+        {
+            "id": 38,
+            "destination_id": 7,
+            "image": "galleries/CihbsRfEs8xhyGrRBpFrdsql7Z8KBv9wkRFunGuH.jpg",
+            "caption": "Suasana di Museum Huruf Jember",
+            "created_at": "2026-12-08 07:50:52",
+            "updated_at": "2026-12-08 07:50:52"
+        },
+        {
+            "id": 39,
+            "destination_id": 9,
+            "image": "galleries/8m7g2cp6ihu8VoZx08X5FQ4IgRza1niAyTOyENqG.jpg",
+            "caption": "Suasana di Jember Mini Zoo",
+            "created_at": "2026-12-09 14:24:46",
+            "updated_at": "2026-12-09 14:24:46"
+        },
+        {
+            "id": 41,
+            "destination_id": 9,
+            "image": "galleries/0NQV0b8O0ieEOeDyakFY8A9FlwipGY815YYy7kS0.jpg",
+            "caption": "Suasana di Jember Mini Zoo",
+            "created_at": "2026-12-09 14:24:46",
+            "updated_at": "2026-12-09 14:24:46"
+        },
+        {
+            "id": 42,
+            "destination_id": 9,
+            "image": "galleries/ty8EQfebSC4ox0gknz7CjCR03q9cnGA75YxxQkK2.webp",
+            "caption": "Suasana di Jember Mini Zoo",
+            "created_at": "2026-12-09 14:24:46",
+            "updated_at": "2026-12-09 14:24:46"
+        }
+    ],
+    "reports": [
+        {
+            "id": 1,
+            "user_id": 2,
+            "destination_id": 1,
+            "report_type": "Harga tiket",
+            "description": "Saat akhir pekan dan hari libur nasional, tarif tiket masuk mengalami penyesuaian menjadi Rp 35.000 per orang.",
+            "status": "Menunggu",
+            "admin_note": null,
+            "created_at": "2026-12-04 03:27:35",
+            "updated_at": "2026-12-04 03:27:35"
+        },
+        {
+            "id": 2,
+            "user_id": 3,
+            "destination_id": 3,
+            "report_type": "Alamat atau lokasi",
+            "description": "gak sesuai titiknya",
+            "status": "Ditolak",
+            "admin_note": "alamat sudah sesuai",
+            "created_at": "2026-12-04 07:50:00",
+            "updated_at": "2026-12-08 08:03:01"
+        },
+        {
+            "id": 3,
+            "user_id": 3,
+            "destination_id": 1,
+            "report_type": "Harga tiket",
+            "description": "harga tiket naik",
+            "status": "Diterima",
+            "admin_note": "terima kasih, laporan telah kami konfirmasi dan kami sesuaikan kembali",
+            "created_at": "2026-12-04 12:14:04",
+            "updated_at": "2026-12-07 18:33:08"
+        },
+        {
+            "id": 55,
+            "user_id": 4,
+            "destination_id": 3,
+            "report_type": "Informasi lainnya",
+            "description": "jalannya jika malam menyeramkan",
+            "status": "Diterima",
+            "admin_note": "koordinat peta telah diperbarui",
+            "created_at": "2026-12-09 12:17:54",
+            "updated_at": "2026-12-09 13:43:00"
+        }
+    ]
+}
